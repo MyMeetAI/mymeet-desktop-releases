@@ -1,10 +1,10 @@
-version: 0.1.85
+version: 0.1.86
 files:
-  - url: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/mac-v0.1.85/Mymeet.ai-0.1.85-arm64-mac.zip
-    sha512: 3Hw/iczGmE6ZGKmHFUwV/rX+BXOIsY3mSS6qDRSMfuv7a7hy/OhTiy7ZQot1uwel2y9PTyH+BCf1mthvlDJ+5A==
-    size: 137314613
-  - url: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/mac-v0.1.85/Mymeet.ai-0.1.85-x64-mac.zip
-    sha512: Jy+3UwIVHdhvbLis3b2peUlOSl5SADBkNyhCVnGIPfo68dD8J8+Pfn4nNWvh0m7ZLDV6VM0G/e8oOP26ZRA51w==
-    size: 144236681
-path: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/mac-v0.1.85/Mymeet.ai-0.1.85-x64-mac.zip
-sha512: Jy+3UwIVHdhvbLis3b2peUlOSl5SADBkNyhCVnGIPfo68dD8J8+Pfn4nNWvh0m7ZLDV6VM0G/e8oOP26ZRA51w==
+  - url: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/mac-v0.1.86/Mymeet.ai-0.1.86-arm64-mac.zip
+    sha512: ZJtt735jytCZvqz5a1XGyiaw6tuEB0ojzrRmcp6bU7g3CbQQU1o6IwlVczkqBfDuqfslRKVNFNcs+oFRn3VW3A==
+    size: 137367201
+  - url: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/mac-v0.1.86/Mymeet.ai-0.1.86-x64-mac.zip
+    sha512: NeZu4znUzRjUhak5HyvOXHcC5Ut8EV2+/XiKHiJPZ6+yWf/W5yAyX1Xk2K/mHMKxsZnlMOqgjw0r9QYAnXmZtg==
+    size: 144289974
+path: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/mac-v0.1.86/Mymeet.ai-0.1.86-x64-mac.zip
+sha512: NeZu4znUzRjUhak5HyvOXHcC5Ut8EV2+/XiKHiJPZ6+yWf/W5yAyX1Xk2K/mHMKxsZnlMOqgjw0r9QYAnXmZtg==
