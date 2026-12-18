@@ -1,10 +1,10 @@
-version: 0.1.75
+version: 0.1.76
 files:
-  - url: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/win-v0.1.75/Mymeet.ai-0.1.75-x64-Setup.exe
-    sha512: UBlGyvJPVocF4k2/e8xpABVPjoDa4buuu4mWvuHW/sEnIeafm1PEo1rKSYbzY+U4kkLdRN+LbyikSu1nWpFaiw==
-    size: 88089368
-  - url: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/win-v0.1.75/Mymeet.ai-0.1.75-ia32-Setup.exe
-    sha512: kubeqEqLEMv7+jedRrJnRKvFlJgzuozisBiNg3zOpySxHXVfHjA0ZpNrXM7kMBZCekX+9H/4/9ro8xI9G+2e6Q==
-    size: 82364040
-path: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/win-v0.1.75/Mymeet.ai-0.1.75-x64-Setup.exe
-sha512: UBlGyvJPVocF4k2/e8xpABVPjoDa4buuu4mWvuHW/sEnIeafm1PEo1rKSYbzY+U4kkLdRN+LbyikSu1nWpFaiw==
+  - url: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/win-v0.1.76/Mymeet.ai-0.1.76-x64-Setup.exe
+    sha512: 3jxed3HB2woDIW6/8YSC5jEwgm+aUfwxKZvHIo7Q9qxd7h+bLdYKxX3pCqYelspE4H751s9sXgpIMwbqpL4rCQ==
+    size: 88132200
+  - url: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/win-v0.1.76/Mymeet.ai-0.1.76-ia32-Setup.exe
+    sha512: 5qJSyMrJqD1B3fWgT0vX/2yF9HZBmglccmLt2WaYxr4EtWQQprDnpXSm1w74sf7bXw/2mG2WEjrxyqCIRzI6vw==
+    size: 82406720
+path: https://github.com/MyMeetAI/mymeet-desktop-releases/releases/download/win-v0.1.76/Mymeet.ai-0.1.76-x64-Setup.exe
+sha512: 3jxed3HB2woDIW6/8YSC5jEwgm+aUfwxKZvHIo7Q9qxd7h+bLdYKxX3pCqYelspE4H751s9sXgpIMwbqpL4rCQ==
